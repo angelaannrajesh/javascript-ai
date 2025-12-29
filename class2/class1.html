@@ -1,0 +1,89 @@
+<!DOCTYPE html >
+<html>
+    <head>
+        <title>
+            Basics of JavaScript
+        </title>
+    </head>
+    <body>
+
+        <!--------------------------Javascript-------------------->
+        <!--Javascript is used to create animation, drawings, to give functionality to the web pages and website.
+        used in machine learning and AI.
+        -->
+
+        <!--Two ways to connect Javscript with HTML
+        1. Internal Javscript : we use script tag in html and do coding in that in body tag.
+        2. External Javscript : create seperate javscript file with extension .js.
+         and connect with html using script tag src
+        -->
+
+
+        <script>
+// are used to comments
+// Here we can do the Javscript coding.
+
+//------------------------------------Variables-----------------------
+//Variables are used to store data such as number, string(text), boolean values(True or False).
+//Variables can store only one value at one time.
+//; is given at the end in Javascript.
+//Variable name should not have a space and it should always begin with text not number.
+//variable name should be in regards to what we are storing. name should be always which makes sense.
+//let, const, var can be used to create a variable.
+//syntax(format) to create variable : let variablename=value(text, number, boolean value)
+let fruit="apple";
+//text is always written in " ".Numbers and boolean values are never written in " ".
+// variables are used so that to store a value which we know that will be using it again n again.
+let number=100;
+let number1=200;
+document.write((number+number1) +"<br>");
+//document.write() is a function used to print message on screen it is similar to p tag
+
+//-------------------------------D\ference between let, var, const----------------
+//let and var keywordes are used to create variables whic can be changed. so value can be change it later.
+
+let add=23;// let is used only when we create vraiable one time in the beginning.
+document.write(add+ "<br>"); // br tag  is used to break the line so we can go to netx line.
+// + sign is used to add two numbers and is also used to attach text with number.
+//change the value
+add=100;
+document.write(add+"<br>");
+
+//const variable are fixed which cannot be changed ,once created its done.. If we try to change the variable then error will come.
+const name="John";
+//change name variable
+name="Hello";
+document.write(name+"<br>");
+
+//---------------------------------To check errors-------------------
+//We can check the error by clicking on console. 
+
+//It is used to print message in console.log(). it is similar to document.write(). it prints on screen and console.log() prints on console.
+console.log(number+number1);
+console.log("Model done");
+
+//----------------------------------Assigment---------------------------
+//print the table of 13(* multiply). + sign is used to join text and number together
+document.write(("13*1=" + 13*1)+"<br>" );
+document.write(("13*2=" + 13*2)+"<br>" );
+document.write(("13*3=" + 13*3)+"<br>" );
+document.write(("13*4=" + 13*4)+"<br>" );
+document.write(("13*5=" + 13*5)+"<br>" );
+document.write(("13*6=" + 13*6)+"<br>" );
+document.write(("13*7=" + 13*7)+"<br>" );
+document.write(("13*8=" + 13*8)+"<br>" );
+document.write(("13*9=" + 13*9)+"<br>" );
+document.write(("13*10=" + 13*10)+"<br>" );
+//create two variables and store numbers in them and perform subtraction, multiplication, divide etc.
+let num1 = 2
+let num2 = 3
+document.write((num1+num2) + "<br>")
+document.write((num1-num2) + "<br>")
+document.write((num1/num2) + "<br>")
+document.write((num1*num2) + "<br>")
+//create variable name and store name in that and print on consloe.log()
+var color = "red"
+console.log(color)
+        </script>
+    </body>   
+</html>
